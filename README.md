@@ -27,6 +27,10 @@ terminal. The demo uses temporary sample files. Close the tab to end it.
 Install Android Studio, a Java 21 JDK, the Android SDK and an Android
 `Medium_Phone_API_37.0` virtual device. Set `JAVA_HOME` and `ANDROID_HOME`.
 Use a checkout path without spaces or shell metacharacters, such as `C:\src\bfe`.
+Run Capacitor from the checkout's actual directory. A Windows junction
+can cause it to generate an invalid path for `:capacitor-android`. If Gradle
+reports a missing project directory, rerun `npm run build:apk` from the
+actual directory before retrying Gradle.
 The emulator launcher uses Gradle offline. On a fresh machine, populate
 the dependency cache once with network access before running the demo:
 
