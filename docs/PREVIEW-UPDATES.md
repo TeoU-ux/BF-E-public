@@ -33,8 +33,9 @@ authentication, file access, UTF-8 validation, hashing and auditing.
 These are median times for line-ending detection alone, with 31 measured
 runs after five warm-ups per input. The LF-only and no-ending improvements
 come from Node.js byte searches. The benchmark excludes file access,
-decoding, hashing and network latency. Overall server latency and memory
-usage remain unmeasured.
+decoding, hashing and network latency. The [R0 baseline](RUST-BASELINE.md)
+reports subsequent development measurements for loopback HTTPS requests,
+combined process memory and watcher latency.
 
 ## Android comparison
 
