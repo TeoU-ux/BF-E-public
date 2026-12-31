@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="referrer" content="no-referrer" />
+    <title>BF&amp;E · File explorer</title>
+  </head>
+  <body>
+    <header class="masthead" hidden>
+      <div class="brand">
+        <svg width="38" height="34" viewBox="0 0 42 36" aria-hidden="true">
+          <path fill="#173a95" d="M1 7a5 5 0 0 1 5-5h9l5 5h14a4 4 0 0 1 4 4v18H1Z"/>
+          <path fill="#91baff" d="M5 10h30v17H5z"/>
+          <path fill="#fff" d="M8 13h24v13H8z"/>
+          <path fill="#2c62db" d="M1 29l5-11a4 4 0 0 1 4-2h29q3 0 2 3l-5 12q-1 3-5 3H6q-5 0-5-5Z"/>
+          <path stroke="white" stroke-width="2.5" stroke-linecap="round" d="M13 22h9m-11 5h5"/>
+        </svg>
+        BF&amp;E
+        <span class="product">File explorer</span>
+      </div>
+      <div id="connection"></div>
+    </header>
+    <main id="app">
+      <noscript>BF&amp;E needs JavaScript to connect to your PC.</noscript>
+    </main>
+    <template id="welcome">
+      <section class="welcome">
+        <div class="illustration">
+          <svg viewBox="0 0 264 205" aria-hidden="true">
+            <defs>
+              <linearGradient id="face" x2="0.35" y2="1">
+                <stop stop-color="#528cf8"/><stop offset="1" stop-color="#255bd5"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="134" cy="178" rx="100" ry="7" fill="#d2e0fa"/>
+            <g stroke="#85a4db" stroke-width="1.5" fill="#fff">
+              <rect x="28" y="24" width="172" height="123" rx="10"/>
+              <path d="M28 47h172M40 36h5m5 0h5m5 0h5"/>
+              <rect x="40" y="60" width="42" height="75" rx="4" fill="#edf4ff" stroke="none"/>
+              <path d="M49 73h22m-22 12h16m-16 12h22m-22 12h12" stroke-linecap="round"/>
+            </g>
+            <path fill="#1e469e" d="M76 84q0-8 9-8h32l14 12h81q8 0 8 8v77H76Z"/>
+            <g transform="rotate(-8 144 123)">
+              <rect x="94" y="63" width="104" height="93" rx="6" fill="#c6d9fc" stroke="#7198db"/>
+              <rect x="103" y="71" width="102" height="93" rx="6" fill="white" stroke="#7198db"/>
+              <path d="M116 85h48m-48 9h70" stroke="#adc6ee" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <path d="M76 169l15-55q1-6 8-6h130q8 0 6 8l-15 55q-2 7-10 7H85q-10 0-9-9Z" fill="url(#face)"/>
+            <path d="M108 128h32m-36 13h18" stroke="white" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="206" cy="157" r="24" fill="white" stroke="#bed2f4" stroke-width="1.5"/>
+            <path d="M204 162l-2 2a5 5 0 1 1-7-7l5-5a5 5 0 0 1 7 0m1 0 2-2a5 5 0 1 1 7 7l-5 5a5 5 0 0 1-7 0m-4 0 10-10" fill="none" stroke="#2158c9" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="access"></div>
+      </section>
+    </template>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "@bfe/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "npm --prefix ../protocol run build",
+    "dev": "node ../node_modules/vite/bin/vite.js",
+    "prebuild": "npm --prefix ../protocol run build",
+    "build": "node ../node_modules/vite/bin/vite.js build --base / --manifest",
+    "prebuild:apk": "npm --prefix ../protocol run build",
+    "build:apk": "node ../node_modules/vite/bin/vite.js build --base ./",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@bfe/protocol": "0.1.0",
+    "@noble/post-quantum": "0.8.0"
+  }
+}

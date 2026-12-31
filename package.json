@@ -1,0 +1,37 @@
+{
+  "name": "bfe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "protocol",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "generate": "npm run build --workspace @bfe/protocol && node scripts/generate.mjs",
+    "build:browser": "npm run build --workspace @bfe/client",
+    "build:apk": "npm run build:apk --workspace @bfe/client && node node_modules/@capacitor/cli/bin/capacitor sync android",
+    "dev": "npm run dev --workspace @bfe/client",
+    "build:demo": "npm run build:browser && npm run build --workspace @bfe/server",
+    "demo": "npm run build:demo && node scripts/browser-demo.mjs",
+    "demo:android": "npm run build:apk && node scripts/android-demo.mjs",
+    "demo:folder": "npm run build:apk && npm run build --workspace @bfe/server && node scripts/android-demo.mjs --folder",
+    "test:demo": "npm run build:demo && node --test scripts/browser-demo.test.mjs",
+    "test": "npm run build --workspace @bfe/protocol && npm run build --workspace @bfe/server && npm run test --workspace @bfe/protocol && npm run test --workspace @bfe/server && npm run test --workspace @bfe/client",
+    "test:api": "npm run build --workspace @bfe/protocol && npm run build --workspace @bfe/server && npm run test --workspace @bfe/server"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/node": "^26.6.12",
+    "playwright-core": "1.66.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  },
+  "overrides": {
+    "plist": "5.0.1"
+  }
+}

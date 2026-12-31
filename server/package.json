@@ -1,0 +1,27 @@
+{
+  "name": "@bfe/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bfe": "dist/cli.js"
+  },
+  "files": [
+    "dist/*.js"
+  ],
+  "scripts": {
+    "build": "node ../node_modules/typescript/bin/tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "node --test --test-concurrency=2 test/"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "fastify": "^5.12.10",
+    "koffi": "^3.5.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.0"
+  }
+}

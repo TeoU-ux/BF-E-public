@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BF&amp;E</string>
+    <string name="check_pc">Check PC</string>
+    <string name="pair_pc">Pair PC</string>
+    <string name="live_files">Live files</string>
+    <string name="pc_check_intro">Check the PC’s identity and BF&amp;E version only. Nothing is paired or saved. Use the public fingerprint from your PC. Never enter a pairing code.</string>
+    <string name="done">Done</string>
+    <string name="title_activity_main">BF&amp;E</string>
+    <string name="package_name">app.bfe.client</string>
+    <string name="custom_url_scheme">app.bfe.client</string>
+</resources>

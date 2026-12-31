@@ -1,0 +1,74 @@
+.apk { background: white; overscroll-behavior: none; }
+.apk button { user-select: none; touch-action: manipulation; min-height: 48px; }
+.apk button:disabled { opacity: .55; }
+.apk #app {
+  margin: 0 auto;
+  width: min(100%, 48rem);
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.sample-title, .sample-row, .sample-filter, .apk nav, .actions {
+  display: flex;
+  align-items: center;
+}
+.sample-title { padding: 16px var(--gutter) 0; gap: 8px; }
+.sample-title :is(h1, h2) { flex: 1; overflow-wrap: anywhere; max-height: 4.8em; overflow: auto; }
+.sample-title h1 { font-size: 1.55rem; }
+.sample-title h2, .sheet h2 { font-size: 1.125rem; }
+.sample-title .compact { margin-left: -10px; }
+.sample-hint, .sample-count, .sample-editor .error {
+  padding: 5px var(--gutter) 12px;
+  font-size: .875rem;
+}
+.sample-hint, .sample-count { color: var(--muted); }
+.sample-count { padding-block: 14px 6px; font-weight: 550; }
+.sample-filter {
+  margin: 0 var(--gutter);
+  padding-left: 14px;
+  border-radius: 12px;
+  color: var(--muted);
+  background: #f0f4fa;
+}
+.sample-filter input { min-height: 48px; background: transparent; border: 0; color: #17243b; }
+.apk .results { min-height: 100px; }
+.sample-row { border-bottom: 1px solid var(--line); padding-right: 6px; }
+.sample-row .compact { color: var(--muted); width: 48px; }
+.sample-open {
+  gap: 14px;
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 13px var(--gutter);
+  font-size: 1rem;
+}
+.sample-open .icon:first-child { width: 28px; height: 28px; stroke-width: 1.55; }
+.sample-open .file { color: #536f99; }
+.sample-open .next { margin-left: auto; }
+.apk nav { border-top: 1px solid var(--line); padding-block: 6px; }
+.apk nav button { flex: 1; flex-direction: column; gap: 4px; padding: 6px; font-size: .8rem; color: var(--muted); }
+.apk nav [aria-current="true"] { color: var(--blue); font-weight: 700; }
+.apk nav .icon { width: 56px; height: 30px; padding: 4px; border-radius: 16px; }
+.apk nav [aria-current="true"] .icon { background: var(--selected); }
+.apk .sheet {
+  margin: auto auto 0;
+  padding: 22px var(--gutter) calc(12px + env(safe-area-inset-bottom));
+  width: min(100%, 32rem);
+  height: auto;
+  max-height: 90dvh;
+  border-radius: 20px 20px 0 0;
+  overflow-wrap: anywhere;
+}
+.sheet h2 { margin-bottom: 12px; }
+.sheet > button { justify-content: flex-start; gap: 14px; font-size: 1rem; }
+.sheet .actions { justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.sheet .error { margin-top: 6px; }
+.sample-editor textarea {
+  flex: 1;
+  min-height: 6rem;
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  padding: var(--gutter);
+  line-height: 1.65;
+  resize: none;
+  outline-offset: -2px;
+}

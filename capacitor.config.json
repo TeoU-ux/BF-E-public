@@ -1,0 +1,23 @@
+{
+  "appId": "app.bfe.client",
+  "appName": "BF&E",
+  "webDir": "client/dist",
+  "android": {
+    "includePlugins": [],
+    "allowMixedContent": false,
+    "resolveServiceWorkerRequests": false,
+    "webContentsDebuggingEnabled": false,
+    "loggingBehavior": "none"
+  },
+  "displayFeatures": { "polyfill": false },
+  "plugins": {
+    "CapacitorHttp": { "disabled": true },
+    "CapacitorCookies": { "disabled": true },
+    "SystemBars": { "disabled": true }
+  },
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [],
+    "cleartext": false
+  }
+}

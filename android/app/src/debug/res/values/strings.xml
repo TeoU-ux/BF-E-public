@@ -1,0 +1,53 @@
+<resources>
+    <style name="NamesTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <string name="app_name">BF&amp;E Demo</string>
+    <string name="title_activity_main">BF&amp;E Demo</string>
+    <string name="names_title">Demo folder</string>
+    <string name="names_error">Couldn’t load the folder list. Run the demo again on your PC.</string>
+    <string name="names_readonly">Read-only snapshot · Names only</string>
+    <string name="reader_connecting">Connecting the local reader…</string>
+    <string name="reader_ready">Tap a text file · PC originals stay unchanged</string>
+    <string name="reader_failed">Reader offline. Restart the demo on your PC.</string>
+    <string name="reader_loading">Opening text…</string>
+    <string name="reader_denied">Can’t open this file. Check access, UTF-8 encoding, size and line limits.</string>
+    <string name="reader_copy">Edited copy</string>
+    <string name="reader_limit">Session copies are limited to 20 files and 4 MiB total.</string>
+    <string name="reader_exit">Close the viewer and clear your session copies?</string>
+    <string name="code_contents">File contents</string>
+    <string name="code_info">%1$s%2$s</string>
+    <string name="code_back">Back</string>
+    <string name="code_edit">Edit</string>
+    <string name="code_save">Save copy</string>
+    <string name="code_find">Find in file</string>
+    <string name="code_next">Next</string>
+    <string name="code_undo">Undo</string>
+    <string name="code_redo">Redo</string>
+    <string name="code_nomatch">No match</string>
+    <string name="code_dirty">Discard unsaved edits?</string>
+    <string name="code_discard">Discard</string>
+    <string name="code_invalid">Use valid UTF-8 text up to 1 MiB.</string>
+    <string name="code_limits">Edit too large. Limit: 1 MiB, 20,000 lines and 16,384 characters per line.</string>
+    <string name="code_readonly">Read only · Mixed or CR line endings</string>
+    <string name="code_session">Emulator only · Cleared when the viewer closes</string>
+    <string name="code_saved">Saved in memory · PC unchanged</string>
+    <style name="ReaderButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingHorizontal">10dp</item>
+        <item name="android:textColor">#2057CB</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <string name="names_partial">Partial snapshot · Some names are unavailable</string>
+    <string name="names_up">Up</string>
+    <string name="names_close">Close</string>
+    <string name="names_empty">No visible items in this folder</string>
+    <string name="names_unavailable">Folder not included</string>
+    <string name="names_build">Build folder excluded</string>
+    <string name="names_counts">Folders: %1$d · Files: %2$d</string>
+    <string name="names_folder">Folder</string>
+    <string name="names_file">File</string>
+</resources>

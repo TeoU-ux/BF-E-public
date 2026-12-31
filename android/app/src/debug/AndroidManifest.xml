@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- API 37 protects the emulator's 10.0.2.2 host alias. Instrumentation only. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <application android:name=".DemoApplication">
+        <activity
+            android:name=".NamesActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|uiMode|density"
+            android:exported="false"
+            android:theme="@style/NamesTheme" />
+        <activity
+            android:name=".DemoActivity"
+            android:exported="false"
+            android:label="BF&amp;E demo" />
+    </application>
+</manifest>
