@@ -5,6 +5,10 @@ editor prototype. The Android app keeps edits in encrypted local drafts
 and lets you compare a draft with a changed PC file. Windows write-back
 and remote command execution are disabled.
 
+See the [preview development report](docs/PREVIEW-UPDATES.md) for the
+Rust performance measurements and Android comparison changes under development.
+This checkout uses the TypeScript preview implementation and requires no Rust toolchain.
+
 **Development preview.** Use disposable folders and test credentials.
 Physical-phone qualification and Windows replacement safety are incomplete.
 Keep the admin listener on loopback. Do not expose this project to the internet.
